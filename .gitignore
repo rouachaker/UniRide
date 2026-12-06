@@ -1,0 +1,8 @@
+# Dossiers générés par Maven / IntelliJ
+target/
+.idea/
+*.iml
+out/
+# Fichiers système
+.DS_Store
+Thumbs.db
